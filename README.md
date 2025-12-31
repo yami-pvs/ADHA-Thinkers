@@ -44,16 +44,6 @@ As a result:
 - 📊 Read
 
 
-*(Architecture diagram available in /docs)*
-
----
-
-## ▶️ Demo
-📽️ Demo Video: *(to be added)*  
-📄 Demo Guide: [demo.md](demo.md)
-
----
-
 ## 📊 Impact & Opportunity
 - Bridges the gap between learning platforms and job readiness
 - Converts fragmented preparation into a structured journey
