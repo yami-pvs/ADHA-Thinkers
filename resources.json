@@ -1,0 +1,37 @@
+{
+  "python": {
+    "title": "Python for Beginners",
+    "type": "Video",
+    "link": "https://www.youtube.com/watch?v=rfscVS0vtbw"
+  },
+  "sql": {
+    "title": "SQL Full Course",
+    "type": "Video",
+    "link": "https://www.youtube.com/watch?v=HXV3zeQKqGY"
+  },
+  "excel": {
+    "title": "Excel Basics",
+    "type": "Video",
+    "link": "https://www.youtube.com/watch?v=Vl0H-qTclOg"
+  },
+  "power bi": {
+    "title": "Power BI Tutorial",
+    "type": "Video",
+    "link": "https://www.youtube.com/watch?v=AGrl-H87pRU"
+  },
+  "statistics": {
+    "title": "Statistics for Data Science",
+    "type": "Video",
+    "link": "https://www.youtube.com/watch?v=xxpc-HPKN28"
+  },
+  "machine learning": {
+    "title": "Machine Learning by Andrew Ng",
+    "type": "Video",
+    "link": "https://www.youtube.com/watch?v=GwIo3gDZCVQ"
+  },
+  "deep learning": {
+    "title": "Deep Learning Explained",
+    "type": "Video",
+    "link": "https://www.youtube.com/watch?v=aircAruvnKk"
+  }
+}

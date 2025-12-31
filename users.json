@@ -1,0 +1,42 @@
+{
+    "Sreenivas": {
+        "name": "Sreenivas",
+        "experience": "Student",
+        "country": "India",
+        "daily_hours": 2,
+        "goal": "Get a Job",
+        "completed_skills": {
+            "Machine Learning": "Intermediate"
+        },
+        "level": "Beginner",
+        "streak": 1
+    },
+    "sreenivas": {
+        "name": "sreenivas",
+        "experience": "Student",
+        "country": "India",
+        "daily_hours": 2,
+        "goal": "Get a Job",
+        "completed_skills": [
+            "Python",
+            "SQL",
+            "Excel",
+            "Power BI",
+            "Statistics"
+        ],
+        "level": "Explorer"
+    },
+    "seenivas": {
+        "name": "seenivas",
+        "experience": "Student",
+        "country": "India",
+        "daily_hours": 2,
+        "goal": "Get a Job",
+        "completed_skills": {
+            "Python": "Intermediate",
+            "SQL": "Intermediate"
+        },
+        "level": "Beginner",
+        "streak": 1
+    }
+}

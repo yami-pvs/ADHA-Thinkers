@@ -1,0 +1,10 @@
+{
+  "India": {
+    "Data Analyst": ["Python", "SQL", "Excel", "Power BI", "Statistics"],
+    "ML Engineer": ["Python", "Machine Learning", "SQL"]
+  },
+  "USA": {
+    "Data Analyst": ["Python", "SQL", "Statistics", "Tableau"],
+    "ML Engineer": ["Python", "Machine Learning", "Deep Learning"]
+  }
+}
